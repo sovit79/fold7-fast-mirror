@@ -39,7 +39,7 @@ $fallback = $Serial
 $fallbackBlock = ""
 if ($FallbackSerial -ne "") {
   $fallback = $FallbackSerial
-  $fallbackBlock = 'sh.Run """" & adb & """ connect ' + $FallbackSerial + '", 0, True'
+  $fallbackBlock = 'sh.Run """" & adb & """ connect ' + $FallbackSerial + '", 0, False'
 }
 
 $vbs = @'
@@ -65,8 +65,9 @@ Sub Log(msg)
 End Sub
 
 Log "start"
-sh.Run """" & adb & """ connect __SERIAL__", 0, True
+sh.Run """" & adb & """ connect __SERIAL__", 0, False
 __FALLBACK_BLOCK__
+WScript.Sleep 2500
 code = sh.Run("""" & adb & """ -s __SERIAL__ get-state", 0, True)
 Log "get-state rc=" & code
 If code = 0 Then
