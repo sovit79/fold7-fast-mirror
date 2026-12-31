@@ -1,0 +1,8 @@
+# logs and generated outputs
+*.log
+.agent-desktop/
+node_modules/
+
+# scratch
+*.tmp
+*.bak
