@@ -85,6 +85,8 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1 -Serial 192.168.0.42:5555
 
 ## 관련 저장소
 
+📝 배경 설명 글: [sovit79.tistory.com/301](https://sovit79.tistory.com/301?utm_source=github&utm_medium=organic&utm_campaign=tistory-hub&utm_content=readme_fold7_fast_mirror_v1)
+
 [ditto-winv](https://github.com/sovit79/ditto-winv) · [gridtile](https://github.com/sovit79/gridtile) · [session-tracker](https://github.com/sovit79/session-tracker) · [omnipad-gyro-steering](https://github.com/sovit79/omnipad-gyro-steering)
 
 ## 라이선스

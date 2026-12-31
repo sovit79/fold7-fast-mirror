@@ -82,6 +82,8 @@ What the installer does: locates adb/scrcpy, writes `fold7-mirror.vbs` and `watc
 
 ## Related repos
 
+📝 Background post (Korean): [sovit79.tistory.com/301](https://sovit79.tistory.com/301?utm_source=github&utm_medium=organic&utm_campaign=tistory-hub&utm_content=readme_fold7_fast_mirror_v1)
+
 [ditto-winv](https://github.com/sovit79/ditto-winv) · [gridtile](https://github.com/sovit79/gridtile) · [session-tracker](https://github.com/sovit79/session-tracker) · [omnipad-gyro-steering](https://github.com/sovit79/omnipad-gyro-steering)
 
 ## License
